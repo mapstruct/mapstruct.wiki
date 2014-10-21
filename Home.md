@@ -1,1 +1,1 @@
-Welcome to the mapstruct wiki!
+Welcome to the MapStruct wiki!
