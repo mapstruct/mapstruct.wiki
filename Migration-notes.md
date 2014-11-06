@@ -1,3 +1,5 @@
+This page lists breaking changes (either API or behavioral changes) in MapStruct releases.
+
 # 1.0.0.Beta3
 
 * Reverse mapping methods must explicitly be tagged as such via `@InheritInverseConfiguration`
