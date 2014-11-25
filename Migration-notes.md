@@ -4,3 +4,4 @@ This page lists breaking changes (either API or behavioral changes) in MapStruct
 
 * Reverse mapping methods must explicitly be tagged as such via `@InheritInverseConfiguration`
 * The attribute `@Mapping#target()` is mandatory now; It was possible to specify `ignore()` and `dateFormat()` with `source()` rather than `target()` (assuming both are the same), for consistency reasons now always the target of a mapping has to be specified
+* The processor options are prefixed with "mapstruct." now; I.e. `mapstruct.suppressGeneratorTimestamp`, , `mapstruct.defaultComponentModel` and `mapstruct.unmappedTargetPolicy` are to be used now rather than `suppressGeneratorTimestamp`, `unmappedTargetPolicy` and `defaultComponentModel`
