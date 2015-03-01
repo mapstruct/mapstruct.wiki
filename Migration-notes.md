@@ -1,5 +1,10 @@
 This page lists breaking changes (either API or behavioral changes) in MapStruct releases.
 
+# 1.0.0.Beta4
+
+* The annotation `@NullValueMapping` was removed. For method-level configuration of the NullValueMappingStrategy, the attribute `nullValueMappingStrategy` was added to `@BeanMapping`, `@IterableMapping` and `@MapMapping` - this is now in alignment with the class level annotations `@Mapper` and `@MapperConfig`.
+
+
 # 1.0.0.Beta3
 
 * Reverse mapping methods must explicitly be tagged as such via `@InheritInverseConfiguration`
