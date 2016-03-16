@@ -1,5 +1,9 @@
 This page lists breaking changes (either API or behavioral changes) in MapStruct releases.
 
+# 1.1.0.Beta1
+
+* Usage of `@Mapping` for *enum mappings* is **deprecated** and leads to a warning message. Please switch to the new annotation `@ValueMapping` in those cases.
+
 # 1.0.0.Final
 
 * No migration concerns
