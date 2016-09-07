@@ -1,6 +1,10 @@
 This page lists breaking changes (either API or behavioral changes) in MapStruct releases.
 
 
+# 1.1.0.CR1
+
+* The method `getCollectionGetterName` in the SPI `AccessorNamingStrategy` has been deprecated and won't be called by MapStruct anymore. See the [reference documentation](http://localhost:9009/documentation/1.1/reference/html/index.html#using-spi) for more information about the SPI.
+
 # 1.1.0.Beta2
 
 * No migration concerns
