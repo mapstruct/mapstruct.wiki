@@ -1,5 +1,8 @@
 This page lists breaking changes (either API or behavioral changes) in MapStruct releases.
 
+# 1.1.0.CR2
+
+tbd.
 
 # 1.1.0.CR1
 
