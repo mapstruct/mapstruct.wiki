@@ -2,7 +2,7 @@ This page lists breaking changes (either API or behavioral changes) in MapStruct
 
 # 1.1.0.CR2
 
-* Nested mappings that refer to a primitive type source property and map to a target property that inherits from `java.lang.Object` will be mapped to `null` if one of the parent beans of the source property is `null`. So `@Mapping( target = "targetObjectProperty", source = "sourceObjectProperty.primitiveProperty" )` sets `targetObjectProperty` to `null` if `sourceObjectProperty` == `null`. More info: issue #931.
+* Nested mappings that refer to a primitive type source property and map to a target property that inherits from `java.lang.Object` will be mapped to `null` if one of the parent beans of the source property is `null`. So `@Mapping( target = "targetObjectProperty", source = "sourceObjectProperty.primitiveProperty" )` sets `targetObjectProperty` to `null` if `sourceObjectProperty` == `null`. More info: issue [#931](../../issues/931).
 
 * There were once 2 null checks on the source property in generated `java.lang.Collection` to `java.lang.Collection` bean mapping properties. The sequence was as such in pseudo code: `null-check-outer-source-property { null-check-target-propety { null-check-inner-source-propety { mapping } } }` The `null-check-outer-source-property` is removed, since it can be controlled with the `null-check-inner-source-propety`. Please note: `null-check-inner-source-propety` is either the same as `null-check-outer-source-property` when mapped direct or the result of a mapping method. In the latter case, the result of the mapping method can be controlled by the user.
 
