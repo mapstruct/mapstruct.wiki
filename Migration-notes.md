@@ -12,7 +12,7 @@ There are two behavioural changes regarding the handling of `null` values:
 
   Example: `@Mapping( target = "targetObjectProperty", source = "sourceObjectProperty.primitiveProperty" )` sets `targetObjectProperty` to `null` if `sourceObjectProperty == null`.
 
-  More info: issue [#931](../../issues/931).
+  More info: issue [#931](../issues/931).
 
 * There were once two null checks on the source property in generated `java.lang.Collection` to `java.lang.Collection` mappings. The sequence was as such in pseudo code: `null-check-outer-source-property { null-check-target-propety { null-check-inner-source-propety { mapping } } }` The `null-check-outer-source-property` is removed, since it can be controlled with the `null-check-inner-source-propety`. Please note: `null-check-inner-source-propety` is either the same as `null-check-outer-source-property` when mapped direct or the result of a mapping method. In the latter case, the result of the mapping method can be controlled by the user.
 
