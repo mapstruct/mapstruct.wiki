@@ -1,5 +1,9 @@
 This page lists breaking changes (either API or behavioral changes) in MapStruct releases.
 
+# 1.2.0.Beta1
+
+tbd.
+
 # 1.1.0.Final
 
 * No migration concerns compared to 1.1.0.CR2.
