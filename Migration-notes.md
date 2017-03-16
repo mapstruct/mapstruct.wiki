@@ -1,5 +1,9 @@
 This page lists breaking changes (either API or behavioral changes) in MapStruct releases.
 
+# 1.2.0.Beta2
+
+* No migration concerns compared to 1.2.0.Beta1.
+
 # 1.2.0.Beta1
 
 * MapStruct from now on starts to generate methods when property names match between source and target and there is no matching method available. This was already done for Map - and Iterable mapping methods. Prior to this release, one had to define an mapping method or to have a qualifying method in one of the mappers in the 'uses' field in @Mapper. MapStruct will generate an error when its not able to do so.
