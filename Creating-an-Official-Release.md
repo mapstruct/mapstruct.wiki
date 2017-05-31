@@ -21,7 +21,7 @@ Use the following steps to create an official release:
     * From `./target/checkout/distribution/target/`, upload the `zip`, `tar.gz` and `asc` files to Sourceforge and to the GitHub release (and make it publicly visible). For Sourceforge, you can also add the `readme.md`.
 * Add the new version to the [Migration-Notes](https://github.com/mapstruct/mapstruct/wiki/Migration-notes) wiki.
 * Checkout the `master` branch for `mapstruct.org`:
-    * Add the generated docs from `./target/checkout/distribution/.../docs` to the proper places below `static/documentation`. When overwriting the docs of a version, make sure to purge existing files below `api/` to not leave any stale or renamed API docs there.
+    * Add the generated docs from `./target/checkout/distribution/.../docs` to the proper places below `static/documentation`. When overwriting the docs of a version, make sure to purge existing files below `api/` to not leave any stale or renamed API docs there. Also make sure that you change the name of the `mapstruct-reference-guide.html` to `index.html`.
     * Update `config.toml` and `config/documentation/reference-guide.md`.
     * Write an announcement blog post containing all the relevant links :).
     * Check the generated docs and publish them to mapstruct.org
