@@ -1,5 +1,9 @@
 This page lists breaking changes (either API or behavioral changes) in MapStruct releases.
 
+# 1.2.0.Beta3
+
+* See information in the [releases](https://github.com/mapstruct/mapstruct/releases) for more information.
+
 # 1.2.0.Beta2
 
 * MapStruct now uses the `unmappedTargetPolicy` when generating matching methods (see [#1104](https://github.com/mapstruct/mapstruct/issues/1104)).
