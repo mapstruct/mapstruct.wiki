@@ -1,5 +1,7 @@
 This page lists breaking changes (either API or behavioral changes) in MapStruct releases.
 
+Starting from `1.2.0.Beta3`. All the migration notes can be found at [releases](https://github.com/mapstruct/mapstruct/releases)
+
 # 1.2.0.Beta3
 
 * See information in the [releases](https://github.com/mapstruct/mapstruct/releases) for more information.
