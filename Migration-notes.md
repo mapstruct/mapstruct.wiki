@@ -9,6 +9,7 @@ Starting from `1.2.0.Beta3`. All the migration notes can be found at [releases](
 # 1.2.0.Beta2
 
 * MapStruct now uses the `unmappedTargetPolicy` when generating matching methods (see [#1104](https://github.com/mapstruct/mapstruct/issues/1104)).
+* MapStruct now inherits `@InheritReverseConfiguration` from config prototype methods (see [#1065](https://github.com/mapstruct/mapstruct/issues/1065)).
 
 # 1.2.0.Beta1
 
