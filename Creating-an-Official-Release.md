@@ -9,6 +9,7 @@
 
 Use the following steps to create an official release:
 
+* Depending on what kind of machine you are using to perform the release. You might need to run `export GPG_TTY=$(tty)` [source](https://unix.stackexchange.com/questions/257061/gentoo-linux-gpg-encrypts-properly-a-file-passed-through-parameter-but-throws-i/257065#257065). This is needed for the setup with macOS Sierra 10.12.6 
 * Checkout `master` branch
 * Run `mvn clean release:prepare release:perform`:
     * When prompted, enter the release version and the new SNAPSHOT version (for non-final releases, the new SNAPSHOT version is the same as the old SNAPSHOT version).
