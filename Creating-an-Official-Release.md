@@ -19,7 +19,7 @@ Use the following steps to create an official release:
 * Everything is fine? Great!
     * "Close" and "Release" the staging repository. (The new version is usable within a couple of minutes, finding them through search.maven.org might take a couple of hours until the next indexing-cycle.)
     * `git push` the two commits and the tag (!) created by Maven to GitHub.
-    * From `./target/checkout/distribution/target/`, upload the `zip`, `tar.gz` and `asc` files to Sourceforge and to the GitHub release (and make it publicly visible). For Sourceforge, you can also add the `readme.md`.
+    * From `./target/checkout/distribution/target/`, upload the `zip`, `tar.gz` and `asc` files to the GitHub release (and make it publicly visible).
 * Add the new version to the [Migration-Notes](https://github.com/mapstruct/mapstruct/wiki/Migration-notes) wiki.
 * Checkout the `master` branch for `mapstruct.org`:
     * Add the generated docs from `./target/checkout/distribution/.../docs` to the proper places below `static/documentation`. When overwriting the docs of a version, make sure to purge existing files below `api/` to not leave any stale or renamed API docs there. Also make sure that you change the name of the `mapstruct-reference-guide.html` to `index.html`.
