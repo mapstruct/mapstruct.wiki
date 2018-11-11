@@ -15,7 +15,7 @@ Use the following steps to create an official release:
     * When prompted, enter the release version and the new SNAPSHOT version (for non-final releases, the new SNAPSHOT version is the same as the old SNAPSHOT version).
     * Depending on your GPG installation, you'll be somehow prompted for your GPG-Passphrase.
 * Once the build is finished, check the staging-repository on https://oss.sonatype.org and perhaps the artifacts created in `./target/checkout/distribution/target/mapstruct-*-dist/mapstruct-*/docs`.
-    * If you see any problems, drop the staging repository and `git reset --hard HEAD~2` to drop the two version-change commits made by the release plugin and delete the created git tag (Maven didn't push anything upstream, so you only need local operations here).
+    * If you see any problems, drop the staging repository and `git reset --hard HEAD~2` to drop the two version-change commits made by the release plugin and `get tag -d release-version` to delete the created git tag (Maven didn't push anything upstream, so you only need local operations here).
 * Everything is fine? Great!
     * "Close" and "Release" the staging repository. (The new version is usable within a couple of minutes, finding them through search.maven.org might take a couple of hours until the next indexing-cycle.)
     * `git push` the two commits and the tag (!) created by Maven to GitHub.
