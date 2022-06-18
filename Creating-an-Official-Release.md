@@ -2,8 +2,7 @@
 
 * Installed tools:
    * an up-to-date Maven installation
-   * an up-to-date Oracle JDK 8
-   * graphviz is installed and on the `$PATH`
+   * an up-to-date JDK 11
    * gpg is installed, a signing key has been created and the `~/.m2/settings.xml` contains the (encoded) credentials for `oss.sonatype.org`. See http://central.sonatype.org/pages/apache-maven.html for details.
 ## Performing the Release
 
