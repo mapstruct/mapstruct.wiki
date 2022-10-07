@@ -25,7 +25,7 @@ Use the following steps to create an official release:
     * Update `config.toml` and `content/documentation/reference-guide.md`.
     * Write an announcement blog post containing all the relevant links :).
     * Check the generated docs and publish them to mapstruct.org
-* If this was a new final release, update the "Latest Stable Version" badge and the version strings in the examples in `readme.md` and push the changes to master (note: the "latetest version" badge won't update before the search.maven.org index was updated).
+* If this was a new final release, update the "Latest Stable Version" badge and the version strings in the examples in `readme.md` and push the changes to master (note: the "latest version" badge won't update before the search.maven.org index was updated).
 * Announce on Twitter and on the mapstruct-users Google group.
 * Celebrate! 🎉 
 
