@@ -22,7 +22,7 @@ Use the following steps to create an official release:
 * Add the new version to the [Migration-Notes](https://github.com/mapstruct/mapstruct/wiki/Migration-notes) wiki.
 * Checkout the `master` branch for `mapstruct.org`:
     * Add the generated docs from `./target/checkout/distribution/.../docs` to the proper places below `static/documentation`. When overwriting the docs of a version, make sure to purge existing files below `api/` to not leave any stale or renamed API docs there. Also make sure that you change the name of the `mapstruct-reference-guide.html` to `index.html`.
-    * Update `config.toml` and `config/documentation/reference-guide.md`.
+    * Update `config.toml` and `content/documentation/reference-guide.md`.
     * Write an announcement blog post containing all the relevant links :).
     * Check the generated docs and publish them to mapstruct.org
 * If this was a new final release, update the "Latest Stable Version" badge and the version strings in the examples in `readme.md` and push the changes to master (note: the "latetest version" badge won't update before the search.maven.org index was updated).
